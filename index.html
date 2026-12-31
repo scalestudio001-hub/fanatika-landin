@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fanatika Estudio</title>
-<meta name="claude:search" content="Landing en español de un estudio de diseño que vende logos y páginas web. Muestra cinco opciones con precio, cada una con un ejemplo que se abre completo, y una barra que suma el total y el abono. Fondo rosa palo, tarjetas claras y carbón. También: página de precios, cotizador, portafolio, landing page.">
+<meta name="claude:search" content="Landing en español de un estudio de diseño que vende logos, páginas web y contenido gráfico para redes. Muestra cinco opciones con precio y ejemplo, ocho piezas gráficas para armar un pedido, y barras que suman el total y el abono. Fondo rosa palo, tarjetas claras y carbón. También: página de precios, cotizador, portafolio, landing page.">
 <meta name="description" content="Logos, identidad de marca y páginas web para emprendimientos que quieren verse y vender como profesionales. Cotiza por WhatsApp.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='5' fill='%23C98B9C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +31,7 @@ header .btn:hover{background:var(--tinta);color:var(--claro)}
 @media(max-width:760px){nav{display:none}.firma{font-size:32px}}
 </style>
 <header id="inicio"><a class="firma" href="#inicio" aria-label="Fanatika, inicio">Fanatika</a>
-<nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#precios">Precios</a><a href="#proceso">Proceso</a><a href="#cotizar">Más servicios</a></nav>
+<nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#precios">Precios</a><a href="#grafico">Contenido</a><a href="#proceso">Proceso</a><a href="#cotizar">Más servicios</a></nav>
 <a class="btn" data-wa href="https://wa.me/56940819360" target="_blank" rel="noopener">Contacto</a></header>
 
 <style>
@@ -206,6 +206,33 @@ h1 span{white-space:nowrap}h1 i{display:inline-block;width:.17em;height:.17em;bo
 <div class="desp"><h3>En landing, web, carta y tienda</h3><div><b>Hosting: $0</b><p>Es el espacio donde vive tu página. Te configuro una cuenta gratis a tu nombre. En la tienda ya viene con Shopify, que además cobra un 2% por venta, aparte de tu medio de pago.</p></div><div><b>Dominio .cl: $9.990 al año</b><p>Es tu dirección, como tunegocio.cl. Queda a tu nombre y se paga a NIC Chile, sin recargo.</p></div><div><b>Una mantención gratis al año</b><p>Revisamos tu página juntos y ajustamos textos, fotos o datos que hayan cambiado.</p></div><div><b>Avisos para que no se te pase</b><p>Te recuerdo cada año renovar tu dominio. Si tienes tienda, también te aviso del pago de Shopify los primeros 3 meses.</p></div></div></section>
 
 <style>
+#grafico{position:relative;z-index:1}#grafico h2{max-width:15ch}#grafico .in{color:var(--gris);font-size:clamp(17px,1.4vw,20px);max-width:46ch;margin-top:26px}
+.gr{list-style:none;margin:clamp(40px,5vw,76px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(40px,4vw,64px) clamp(14px,1.8vw,28px)}
+.gr li{display:flex;flex-direction:column}.gr img{width:100%;height:auto;aspect-ratio:1;border-radius:24px;margin-bottom:18px}
+.gr h3{font-size:clamp(21px,1.8vw,28px);line-height:1.12}.gr p{color:var(--gris);font-size:16px;line-height:1.45;margin:6px 0 14px}
+.gr b{margin-top:auto;font:600 clamp(24px,2vw,32px)/1.1 Syne,sans-serif;letter-spacing:-.03em;font-variant-numeric:lining-nums}.gr small{font:500 15px/1.4 Manrope,sans-serif;letter-spacing:0;color:var(--gris)}.gr li>small{margin:6px 0 16px}
+.gr button{appearance:none;min-height:48px;border:1.5px solid #8d8286;border-radius:99px;background:none;color:inherit;font:600 16px Manrope,sans-serif;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.gr button[aria-pressed=true]{background:var(--rosa);border-color:var(--rosa);color:var(--tinta)}@media(hover:hover){.gr button[aria-pressed=false]:hover{background:var(--claro);color:var(--tinta)}}
+#gs{color:var(--tinta);margin-top:clamp(32px,3vw,48px)}#gs[hidden]{display:none}#gs .btn{background:var(--tinta);color:var(--claro)}#gs .btn:hover{background:var(--ciruela)}
+#grafico .nota{color:var(--gris);font-size:16px;max-width:62ch;margin-top:clamp(32px,3vw,48px)}
+@media(max-width:999px){.gr{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 14px}.gr img{border-radius:18px;margin-bottom:14px}}
+@media(min-width:620px) and (max-width:999px){.gr{gap:44px 20px}}
+</style>
+<section class="osc" id="grafico"><h2>Contenido gráfico para tus redes</h2><p class="in">Elige una pieza o arma tu pedido. Todo es digital: te lo mando listo para publicar o compartir por WhatsApp.</p>
+<ul class="gr">
+<li data-p="10000" data-n="Post"><img src="img/post.jpg" width="640" height="640" loading="lazy" alt="Post de una marca de velas con la oferta dos por una"><h3>Post</h3><p>1 imagen para tu perfil</p><b>$10.000</b><small>1 a 2 días hábiles</small><button type="button" aria-pressed="false" aria-label="Agregar Post">Agregar</button></li>
+<li data-p="35000" data-n="Pack de 4 posts"><img src="img/pack.jpg" width="640" height="640" loading="lazy" alt="Cuatro posts de una tienda de plantas"><h3>Pack de 4 posts</h3><p>Los cuatro con la misma línea</p><b>$35.000</b><small>2 a 3 días hábiles</small><button type="button" aria-pressed="false" aria-label="Agregar Pack de 4 posts">Agregar</button></li>
+<li data-p="20000" data-n="Set de 4 historias"><img src="img/historias.jpg" width="640" height="640" loading="lazy" alt="Cuatro historias de una cafetería"><h3>Set de 4 historias</h3><p>Listas para publicar</p><b>$20.000</b><small>2 días hábiles</small><button type="button" aria-pressed="false" aria-label="Agregar Set de 4 historias">Agregar</button></li>
+<li data-p="20000" data-n="Carrusel"><img src="img/carrusel.jpg" width="640" height="640" loading="lazy" alt="Carrusel de tres láminas sobre velas"><h3>Carrusel</h3><p>Hasta 6 láminas</p><b>$20.000</b><small>2 a 3 días hábiles</small><button type="button" aria-pressed="false" aria-label="Agregar Carrusel">Agregar</button></li>
+<li data-p="15000" data-n="Flyer o afiche"><img src="img/flyer.jpg" width="640" height="640" loading="lazy" alt="Flyer de una barbería con precio y horario"><h3>Flyer o afiche</h3><p>En formato post e historia</p><b>$15.000</b><small>1 a 2 días hábiles</small><button type="button" aria-pressed="false" aria-label="Agregar Flyer o afiche">Agregar</button></li>
+<li data-p="15000" data-n="Invitación"><img src="img/invitacion.jpg" width="640" height="640" loading="lazy" alt="Invitación a un cumpleaños infantil"><h3>Invitación</h3><p>Para mandar por WhatsApp</p><b>$15.000</b><small>1 a 2 días hábiles</small><button type="button" aria-pressed="false" aria-label="Agregar Invitación">Agregar</button></li>
+<li data-p="12000" data-n="Tarjeta digital"><img src="img/tarjeta.jpg" width="640" height="640" loading="lazy" alt="Tarjeta digital de una tienda de plantas"><h3>Tarjeta digital</h3><p>Una imagen con tus datos de contacto</p><b>$12.000</b><small>1 a 2 días hábiles</small><button type="button" aria-pressed="false" aria-label="Agregar Tarjeta digital">Agregar</button></li>
+<li data-p="100000" data-n="Contenido del mes"><img src="img/mes.jpg" width="640" height="640" loading="lazy" alt="Mosaico con dieciséis piezas de una marca de velas"><h3>Contenido del mes</h3><p>8 posts y 8 historias</p><b>$100.000<small> al mes</small></b><small>Entrega por partes</small><button type="button" aria-pressed="false" aria-label="Agregar Contenido del mes">Agregar</button></li>
+</ul>
+<p class="nota">Incluye hasta 3 cambios. Partimos con un abono del 30%, y el plazo corre desde que me mandas tus textos y fotos. No incluye impresión. Los ejemplos son de marcas inventadas.</p>
+<div class="sum" id="gs" hidden><div class="nom" aria-live="polite"><small>Tu contenido</small><b id="gQ"></b></div><div class="x"><small>Abono para empezar</small><b id="gP"></b></div><div class="tot"><small id="gL"></small><b id="gT"></b><small class="ab">Abono<span class="pe"> para empezar</span>: <span id="gP2"></span></small></div><a class="btn" id="gB" href="https://wa.me/56940819360" target="_blank" rel="noopener">Lo quiero</a></div></section>
+
+<style>
 #proceso ol{list-style:none;margin:clamp(44px,6vw,96px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px clamp(24px,2.6vw,44px)}
 #proceso li{border-top:1px solid #a89b9f;padding-top:22px}#proceso h3{font-size:clamp(25px,2.1vw,33px);line-height:1.1;min-height:2.3em;margin-bottom:22px}
 #proceso b{display:block;font-weight:600;line-height:1.35}#proceso p{color:var(--gris);margin:4px 0 20px}
@@ -215,8 +242,7 @@ h1 span{white-space:nowrap}h1 i{display:inline-block;width:.17em;height:.17em;bo
 
 <style>#cotizar h2{max-width:16ch}#trabajos{padding-bottom:clamp(64px,7vw,112px)!important}@media(min-width:1200px){#proceso h3{min-height:0!important}}#cotizar .btn{margin-top:clamp(32px,3.6vw,52px)}.svc a{font-weight:600;text-underline-offset:5px}#proceso h3{margin-bottom:12px!important}#proceso p{margin:0!important}@media(max-width:760px){#trabajos ul{gap:26px 16px}#trabajos li:has(.tu),#trabajos li:has(svg){display:none}.svc h3{font-size:25px}}</style>
 <section class="palo" id="cotizar"><h2>¿Necesitas otra cosa? Lo cotizo a tu medida</h2><ul class="svc">
-<li><h3>Kit de marca</h3><p>Logo, paleta de colores, tipografías, plantillas de post, set de historias y tarjeta de presentación.</p><span>5 a 10 días</span></li>
-<li><h3>Contenido para redes</h3><p>Posts, historias y anuncios para Instagram, con el estilo de tu marca.</p><span>Según cantidad</span></li>
+<li><h3>Kit de marca</h3><p>Logo, paleta de colores, tipografías, plantillas de post, set de historias y tarjeta digital.</p><span>5 a 10 días</span></li>
 <li><h3>App a medida</h3><p>Una app simple que se instala en el celular, hecha para tu idea. <a href="https://dancing-brigadeiros-b8e365.netlify.app" target="_blank" rel="noopener">Prueba Dari, mi app de ahorro</a></p><span>4 a 6 semanas</span></li>
 </ul><a class="btn" data-wa href="https://wa.me/56940819360" target="_blank" rel="noopener">Pedir mi cotización</a></section>
 </main>
@@ -237,7 +263,7 @@ footer .firma{font-size:clamp(72px,12vw,176px);line-height:1.1}footer div{displa
   // En el celular, el botón fijo aparece al pasar la portada y se esconde donde ya hay otro botón
   const fab=document.getElementById('fab'), vistos=new Set();
   const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vistos.add(e.target):vistos.delete(e.target));fab.classList.toggle('on',!vistos.size)});
-  document.querySelectorAll('.hero,#precios,#cotizar,footer').forEach(s=>io.observe(s));
+  document.querySelectorAll('.hero,#precios,#grafico,#cotizar,footer').forEach(s=>io.observe(s));
 }
 </script>
 <script>
@@ -289,6 +315,18 @@ footer .firma{font-size:clamp(72px,12vw,176px);line-height:1.1}footer div{displa
     [...$('lM').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
   [...$('lM').children].forEach((b,i)=>b.addEventListener('click',()=>{clearInterval(solo);lp(i)})); lp(0); if(!quieto)solo=setInterval(()=>lp((li+1)%3),3200);
   pintar();
+}
+</script>
+<script>
+{
+  // Contenido gráfico: cada pieza se agrega o se quita, y la barra suma el pedido
+  const $=i=>document.getElementById(i), piezas=[...document.querySelectorAll('.gr li')], plata=n=>'$'+Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,'.');
+  const sumar=()=>{
+    const si=piezas.filter(l=>l.querySelector('button').getAttribute('aria-pressed')==='true'), nombre=si.map(l=>l.dataset.n).join(' + '), total=si.reduce((s,l)=>s+ +l.dataset.p,0);
+    $('gs').hidden=!si.length; $('gQ').textContent=nombre; $('gL').textContent=si.length===1?nombre:si.length+' piezas'; $('gT').textContent=plata(total); $('gP').textContent=$('gP2').textContent=plata(total*.3);
+    $('gB').href='https://wa.me/56940819360?text='+encodeURIComponent(`Hola! Vi el contenido gráfico en tu web y quiero: ${nombre} (${plata(total)}) ✨`);
+  };
+  piezas.forEach(l=>{const b=l.querySelector('button'); b.addEventListener('click',()=>{const si=b.getAttribute('aria-pressed')!=='true'; b.setAttribute('aria-pressed',si); b.textContent=si?'Agregado':'Agregar'; b.setAttribute('aria-label',b.textContent+' '+l.dataset.n); sumar()})});
 }
 </script>
 </body></html>
