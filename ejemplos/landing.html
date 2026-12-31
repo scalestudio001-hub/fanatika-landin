@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Filo Barbería, ejemplo de landing</title><meta name="claude:search" content="Landing de ejemplo de una barbería inventada, con servicios, precios, horario y botón para agendar. Verde oscuro, crema y naranjo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@500;600&display=swap">
+<style>
+:root{--v:#14342B;--c:#F3EAD7;--n:#E4572E;--g:clamp(22px,6vw,88px)}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--c);color:var(--v);font:500 18px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font:800 clamp(74px,15vw,210px)/.84 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.02em;margin:0;text-transform:none}h2{font-size:clamp(52px,8vw,110px)}p{margin:0}
+.b{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;background:var(--n);color:#1b0d07;font-weight:600;font-size:19px;text-decoration:none;border-radius:6px}
+.hero{background:var(--v);color:var(--c);padding:26px var(--g) 0;position:relative;overflow:hidden;min-height:min(820px,100svh);display:flex;flex-direction:column}
+.hero header{display:flex;justify-content:space-between;font-weight:600}.hero h1{margin:clamp(48px,9vh,110px) 0 26px;position:relative;z-index:1}.hero p{max-width:26ch;font-size:21px;margin-bottom:26px;position:relative;z-index:1}.hero .b{align-self:flex-start;position:relative;z-index:1}
+.palo{position:absolute;right:var(--g);bottom:-30px;width:clamp(76px,15vw,190px);height:62%;border-radius:20px 20px 0 0;background:repeating-linear-gradient(-45deg,var(--c) 0 30px,var(--n) 30px 60px,var(--c) 60px 90px,#2f6b8f 90px 120px);background-size:100% 169.7px;animation:gira 3s linear infinite}
+.palo::before{content:"";position:absolute;left:-10%;right:-10%;top:-26px;height:44px;border-radius:22px 22px 6px 6px;background:var(--n)}@keyframes gira{to{background-position:0 -169.7px}}
+section{padding:clamp(64px,10vw,130px) var(--g)}ul{list-style:none;padding:0;margin:36px 0 0}
+li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:3px solid var(--v);padding:18px 0;font:700 clamp(30px,4.4vw,58px)/1 "Barlow Condensed",sans-serif}li>b{flex:none}li small{display:block;font:500 17px/1.4 Barlow,sans-serif;margin-top:6px}
+.dos{background:var(--n);color:#1b0d07;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}.dos p{font-size:21px;margin-top:14px}
+.fijo{position:sticky;bottom:0;background:var(--c);padding:12px var(--g) 16px}.fijo .b{width:100%;justify-content:center}@media(min-width:760px){.fijo{display:none}}
+@media(prefers-reduced-motion:reduce){.palo{animation:none}}
+</style></head><body>
+<div class="hero"><header><span>Filo Barbería</span><span>Calle Ejemplo 123</span></header><h1>Entra largo,<br>sal filo.</h1><p>Corte y barba con hora, sin esperar.</p><a class="b" href="#" data-aviso="Es un ejemplo: aquí se abre tu WhatsApp">Agendar por WhatsApp</a><div class="palo" aria-hidden="true"></div></div>
+<section><h2>Servicios</h2><ul><li><div>Corte<small>Máquina o tijera, 40 minutos</small></div><b>$12.000</b></li><li><div>Barba<small>Perfilado con navaja y toalla caliente</small></div><b>$8.000</b></li><li><div>Corte + barba<small>El completo, 1 hora</small></div><b>$18.000</b></li></ul></section>
+<section class="dos"><div><h2>Horario</h2><p>Martes a sábado<br>10:00 a 20:00</p></div><div><h2>Llegar</h2><p>A una cuadra de la plaza. Hay estacionamiento para bicis.</p></div></section>
+<div class="fijo"><a class="b" href="#" data-aviso="Es un ejemplo: aquí se abre tu WhatsApp">Agendar por WhatsApp</a></div>
+<script src="ej.js"></script></body></html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Maleza, ejemplo de tienda online</title><meta name="claude:search" content="Tienda online de ejemplo de plantas, con marca inventada, productos ilustrados y un carrito que suma. Verdes, terracota y crema.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@500;600;700&display=swap">
+<style>
+:root{--v:#1F3D2B;--l:#D5E3B5;--k:#D4622F;--c:#FBF8EE;--g:clamp(18px,4vw,64px)}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--c);color:var(--v);font:500 17px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font:400 clamp(50px,8vw,120px)/.95 Gloock,Georgia,serif;letter-spacing:-.02em;margin:0}h2{font-size:clamp(36px,4.4vw,60px)}p{margin:0}button{font:700 17px Figtree,sans-serif;cursor:pointer}
+header{position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;background:var(--c);padding:12px var(--g)}header b{font:400 30px/1 Gloock,serif}.ca{appearance:none;border:0;background:var(--v);color:var(--c);min-height:46px;padding:0 20px;border-radius:99px}
+.hero{background:var(--l);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:end;padding:clamp(36px,5vw,70px) var(--g) 0;gap:20px;overflow:hidden}.hero>div{padding-bottom:clamp(30px,5vw,70px)}.hero p{font-size:20px;max-width:30ch;margin:18px 0 0}.hero svg{display:block;width:100%;max-height:430px}
+.p{padding:clamp(40px,6vw,80px) var(--g)}.gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px;margin-top:28px}.gr svg{display:block;width:100%;border-radius:20px;background:var(--l)}.gr article:nth-child(even) svg{background:#F2D9C5}.gr h3{font:600 18px/1.2 Figtree,sans-serif;margin:14px 0 2px}.gr button{appearance:none;width:100%;min-height:48px;border:2px solid var(--v);border-radius:99px;background:none;color:var(--v);margin-top:12px;transition:.2s}.gr button:hover{background:var(--v);color:var(--c)}
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(420px,100vw);max-width:none;background:var(--c);color:var(--v)}dialog::backdrop{background:rgba(20,40,28,.55)}.dr{height:100%;display:flex;flex-direction:column;padding:22px}.dr>div:first-child{display:flex;justify-content:space-between;align-items:center}.dr h2{font-size:34px}.x{appearance:none;border:0;background:none;color:var(--v);min-height:44px;padding:0 8px;text-decoration:underline}
+.it{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid #cfd6bd}.it svg{width:70px;border-radius:12px;background:var(--l)}.q{display:flex;align-items:center;gap:4px}.q button{appearance:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--l);color:var(--v);font-size:21px}.q span{min-width:20px;text-align:center;font-weight:700}
+#cl{flex:1;overflow:auto;margin-top:14px}.to{display:flex;justify-content:space-between;font-weight:700;font-size:22px;padding:18px 0}.pa{appearance:none;border:0;border-radius:99px;min-height:56px;background:var(--k);color:#1d0b02;font-size:19px}
+@media(max-width:900px){.gr{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}.hero svg{max-height:270px}}
+</style></head><body>
+<header><b>Maleza</b><button class="ca" id="ab" type="button">Carrito: <span id="n">0</span></button></header>
+<div class="hero"><div><h1>Plantas que aguantan todo</h1><p>Incluso que se te olvide regarlas. Despacho a todo Chile.</p></div><svg id="hs" viewBox="0 0 460 400" role="img" aria-label="Ilustración de tres plantas"></svg></div>
+<section class="p"><h2>Para partir</h2><div class="gr" id="gr"></div></section>
+<dialog id="dg" aria-label="Carrito"><div class="dr"><div><h2>Tu carrito</h2><button class="x" id="ce" type="button">Cerrar</button></div><div id="cl"></div><div class="to"><span>Total</span><span id="tt">$0</span></div><button class="pa" type="button" data-pagar>Pagar</button></div></dialog>
+<script src="ej.js"></script><script>
+{
+  const pot=(c,x=0)=>`<path d="M${70+x} 142h60l-8 48H${78+x}z" fill="${c}"/><rect x="${64+x}" y="134" width="72" height="14" rx="4" fill="${c}"/>`;
+  const hoja=(a,l,w,c,x=100,y=138)=>`<path transform="rotate(${a} ${x} ${y})" d="M${x} ${y}q${-w} ${-l*.55} 0 ${-l}q${w} ${l*.45} 0 ${l}z" fill="${c}"/>`;
+  const G=['#2F6B3F','#4C8C4A','#1F3D2B'];
+  const S={san:[-14,-5,4,13].map((a,i)=>hoja(a,92+(i%2)*22,17,G[i%3])).join('')+pot('#D4622F'),
+   mon:[-62,-32,-4,26,58].map((a,i)=>hoja(a,86+(i===2?22:0),44,G[i%2])).join('')+pot('#F5F0DF'),
+   cac:'<rect x="80" y="48" width="40" height="92" rx="20" fill="#4C8C4A"/><path d="M80 100H66a10 10 0 0 1-10-10V76M120 88h14a10 10 0 0 0 10-10V62" fill="none" stroke="#4C8C4A" stroke-width="17" stroke-linecap="round"/><path d="M92 60v74M108 60v74" stroke="#2F6B3F" stroke-width="4" stroke-dasharray="3 9"/><circle cx="100" cy="46" r="10" fill="#E88FA0"/>'+pot('#1F3D2B'),
+   pot:[-88,-70,68,88,-30,20].map((a,i)=>hoja(a,58+(i>3?16:0),32,G[i%3])).join('')+'<path d="M72 140q-22 20-18 46M128 140q22 16 20 40" stroke="#4C8C4A" stroke-width="5" fill="none"/><circle cx="54" cy="186" r="8" fill="#2F6B3F"/><circle cx="148" cy="180" r="8" fill="#2F6B3F"/>'+pot('#D4622F')};
+  const L=[['san','Sansevieria',12990],['mon','Monstera',18990],['cac','Cactus florido',8990],['pot','Potus colgante',9990]];
+  const $=i=>document.getElementById(i), f=n=>'$'+n.toString().replace(/\B(?=(\d{3})+$)/g,'.'), C={}, sv=k=>`<svg viewBox="0 0 200 200" aria-hidden="true">${S[k]}</svg>`;
+  $('hs').innerHTML=`<g transform="translate(-10 60) scale(1.72)">${S.san}</g><g transform="translate(190 60) scale(1.72)">${S.cac}</g><g transform="translate(20 -8) scale(2.08)">${S.mon}</g>`;
+  $('gr').innerHTML=L.map(([k,n,p])=>`<article>${sv(k)}<h3>${n}</h3><p>${f(p)}</p><button type="button" data-a="${k}">Agregar</button></article>`).join('');
+  const pinta=()=>{const e=L.filter(([k])=>C[k]); $('n').textContent=e.reduce((s,[k])=>s+C[k],0); $('tt').textContent=f(e.reduce((s,[k,,p])=>s+C[k]*p,0));
+    $('cl').innerHTML=e.length?e.map(([k,n,p])=>`<div class="it">${sv(k)}<div><b>${n}</b><br>${f(p)}</div><div class="q"><button type="button" data-m="${k}" aria-label="Quitar ${n}">−</button><span>${C[k]}</span><button type="button" data-a="${k}" aria-label="Sumar ${n}">+</button></div></div>`).join(''):'<p>Todavía no agregas nada.</p>'};
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-a]'),m=e.target.closest('[data-m]'); if(a){C[a.dataset.a]=(C[a.dataset.a]||0)+1;pinta(); if(!$('dg').open){a.textContent='Agregada';setTimeout(()=>a.textContent='Agregar',1200)}} if(m){C[m.dataset.m]--;pinta()} if(e.target.closest('[data-pagar]')){$('dg').close();avisar('Es un ejemplo: aquí se paga con Webpay o Mercado Pago')}});
+  $('ab').onclick=()=>$('dg').showModal(); $('ce').onclick=()=>$('dg').close(); $('dg').onclick=e=>{if(e.target===$('dg'))$('dg').close()}; pinta();
+}
+</script></body></html>

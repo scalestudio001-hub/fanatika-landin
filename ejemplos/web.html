@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Andamio, ejemplo de web completa</title><meta name="claude:search" content="Web de ejemplo de una empresa inventada de remodelaciones, con cinco secciones: inicio, servicios, nosotros, trabajos y contacto. Azul, amarillo y blanco.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{--a:#1E3FAE;--y:#FFC93C;--f:#F5F3EE;--t:#141B33;--g:clamp(20px,5vw,80px)}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--f);color:var(--t);font:400 18px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;font-stretch:118%;letter-spacing:-.035em;line-height:1;margin:0;text-wrap:balance}h1{font-size:clamp(44px,6.4vw,92px)}h2{font-size:clamp(38px,5vw,70px)}h3{font-size:24px;letter-spacing:-.02em}p{margin:0}
+header{position:sticky;top:0;z-index:5;background:var(--f);display:flex;align-items:center;gap:10px 34px;padding:16px var(--g);flex-wrap:wrap}
+.lg{font-weight:800;font-stretch:125%;font-size:23px;letter-spacing:-.04em;margin-right:auto;display:flex;align-items:center;gap:10px}.lg i{width:22px;height:22px;background:linear-gradient(var(--y),var(--y)) 0 0/100% 5px no-repeat,linear-gradient(var(--y),var(--y)) 0 50%/100% 5px no-repeat,linear-gradient(var(--a),var(--a)) 2px 0/5px 100% no-repeat,linear-gradient(var(--a),var(--a)) 15px 0/5px 100% no-repeat}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:100%}nav button{flex:none;appearance:none;border:0;background:none;font:600 16px Archivo,sans-serif;color:var(--t);padding:11px 14px;border-radius:8px;cursor:pointer;white-space:nowrap}nav button[aria-current]{background:var(--a);color:#fff}
+.pg{display:none}.pg.on{display:block;animation:e .35s}@keyframes e{from{opacity:0;transform:translateY(10px)}}
+.b{appearance:none;border:0;display:inline-flex;align-items:center;min-height:54px;padding:0 26px;background:var(--y);color:var(--t);font:700 18px Archivo,sans-serif;border-radius:10px;cursor:pointer;text-decoration:none}
+.in{background:var(--a);color:#fff;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:end;gap:20px;padding:0 0 0 var(--g);overflow:hidden}.in>div{padding:clamp(40px,8vw,110px) 0}.in p{font-size:20px;max-width:34ch;margin:22px 0 30px}.in svg{display:block;width:100%;height:auto;align-self:end}
+.w{padding:clamp(40px,6vw,88px) var(--g)}.w>p{font-size:20px;max-width:52ch;margin-top:18px}
+.tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}.tr>div{background:#fff;border-radius:14px;padding:26px}.tr p{margin-top:10px}.tr svg{display:block;width:calc(100% + 52px);margin:-26px -26px 20px;border-radius:14px 14px 0 0}
+.no{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:4px solid var(--a)}.no div{padding:22px 22px 0 0}.no b{display:block;font-weight:800;font-stretch:118%;font-size:24px;line-height:1.1;margin-bottom:8px}
+form{display:grid;gap:14px;max-width:560px;margin-top:34px}label{font-weight:600;display:grid;gap:6px}input,textarea{font:400 17px Archivo,sans-serif;padding:14px;border:2px solid #c9cbd6;border-radius:10px;background:#fff;width:100%;color:var(--t)}form .b{justify-self:start}
+footer{background:var(--t);color:#fff;padding:28px var(--g);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.in{grid-template-columns:minmax(0,1fr);padding-right:0}.in>div{padding:44px var(--g) 0 0}.tr,.no{grid-template-columns:minmax(0,1fr)}header{padding:12px var(--g)}nav button{padding:11px 11px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){.pg.on{animation:none}}
+</style></head><body>
+<header><div class="lg"><i></i>Andamio</div><nav aria-label="Secciones" id="nav"><button aria-current="page">Inicio</button><button>Servicios</button><button>Nosotros</button><button>Trabajos</button><button>Contacto</button></nav></header>
+<main>
+<section class="pg on"><div class="in"><div><h1>Tu casa, pero mejor pensada</h1><p>Remodelamos cocinas, baños y terrazas con fecha de término por escrito.</p><button class="b" data-ir="4">Pedir visita</button></div>
+<svg viewBox="0 0 560 520" role="img" aria-label="Ilustración de una casa con andamio"><rect x="60" y="210" width="380" height="310" fill="#F5F3EE"/><path d="M30 220L250 60l220 160z" fill="#FFC93C"/><rect x="110" y="270" width="110" height="100" fill="#8FB3F5"/><path d="M165 270v100M110 320h110" stroke="#141B33" stroke-width="7"/><rect x="280" y="300" width="100" height="220" fill="#E8613C"/><circle cx="362" cy="414" r="7" fill="#141B33"/><rect x="110" y="410" width="110" height="60" fill="#8FB3F5"/><path d="M165 410v60" stroke="#141B33" stroke-width="7"/><g stroke="#141B33" stroke-width="10" fill="none"><path d="M430 120v400M540 120v400M430 200h110M430 330h110M430 460h110M430 330l110-130M430 460l110-130"/></g><rect x="410" y="318" width="150" height="16" fill="#FFC93C"/><circle cx="484" cy="236" r="19" fill="#F0B48C"/><path d="M462 232a22 22 0 0 1 44 0z" fill="#FFC93C"/><path d="M464 318v-44q20-22 40 0v44z" fill="#E8613C"/></svg></div>
+<div class="w"><h2>Tres pasos y a vivirla</h2><div class="tr"><div><h3>Visita</h3><p>Medimos y escuchamos qué necesitas.</p></div><div><h3>Presupuesto</h3><p>Cerrado, con materiales y fechas.</p></div><div><h3>Obra</h3><p>Avances con fotos cada semana.</p></div></div></div></section>
+<section class="pg"><div class="w"><h2>Servicios</h2><p>Elige por dónde partir. Cada proyecto incluye diseño, materiales y limpieza.</p><div class="tr" id="sv"></div></div></section>
+<section class="pg"><div class="w"><h2>Un equipo chico que responde</h2><p>Hablas siempre con la misma persona, desde la primera visita hasta la entrega.</p><div class="no"><div><b>Fecha por escrito</b>Sabes cuándo empieza y cuándo termina.</div><div><b>Precio cerrado</b>Si algo cambia, lo conversamos antes.</div><div><b>Casa limpia</b>Ordenamos al final de cada jornada.</div></div></div></section>
+<section class="pg"><div class="w"><h2>Trabajos</h2><p>Aquí van las fotos de tus proyectos. En este ejemplo son ilustraciones.</p><div class="tr" id="tb"></div></div></section>
+<section class="pg"><div class="w"><h2>Cuéntanos tu idea</h2><form id="fo"><label>Nombre<input id="nm" autocomplete="off"></label><label>¿Qué quieres cambiar?<textarea id="qe" rows="4"></textarea></label><button class="b">Enviar</button></form></div></section>
+</main><footer><span>Andamio Remodelaciones</span><span>Marca inventada para este ejemplo</span></footer>
+<script src="ej.js"></script><script>
+{
+  const D={co:'<rect width="400" height="220" fill="#8FB3F5"/><rect y="150" width="400" height="70" fill="#141B33"/><rect x="30" y="20" width="110" height="60" fill="#F5F3EE"/><rect x="260" y="20" width="110" height="60" fill="#F5F3EE"/><rect y="138" width="400" height="14" fill="#FFC93C"/><path d="M160 20h80l20 50H140z" fill="#E8613C"/><rect x="172" y="112" width="56" height="26" rx="6" fill="#F5F3EE"/>',
+   ba:'<rect width="400" height="220" fill="#DCE6FA"/><path d="M0 60h400M0 120h400M100 0v220M200 0v220M300 0v220" stroke="#fff" stroke-width="4"/><path d="M50 130h230v20q-10 50-60 50H110q-50 0-60-50z" fill="#F5F3EE" stroke="#1E3FAE" stroke-width="8"/><circle cx="330" cy="60" r="34" fill="#FFC93C"/>',
+   te:'<rect width="400" height="220" fill="#FFC93C"/><circle cx="320" cy="60" r="34" fill="#E8613C"/><rect y="160" width="400" height="60" fill="#B9713F"/><path d="M0 178h400M0 198h400" stroke="#8d5229" stroke-width="4"/><path d="M40 30h200M60 30v130M220 30v130" stroke="#141B33" stroke-width="12"/><path d="M50 36h180l-14 24H66z" fill="#1E3FAE"/><rect x="96" y="118" width="90" height="14" fill="#F5F3EE"/><path d="M106 132v28M176 132v28" stroke="#141B33" stroke-width="7"/>'};
+  const im=k=>`<svg viewBox="0 0 400 220" aria-hidden="true">${D[k]}</svg>`;
+  document.getElementById('sv').innerHTML=[['co','Cocinas','Muebles, cubierta e iluminación.'],['ba','Baños','Cañerías, cerámica y artefactos.'],['te','Terrazas','Deck, pérgola y quincho.']].map(([k,a,b])=>`<div>${im(k)}<h3>${a}</h3><p>${b}</p></div>`).join('');
+  document.getElementById('tb').innerHTML=[['te','Terraza en Ñuñoa','12 días'],['co','Cocina en Chillán','18 días'],['ba','Baño en Iquique','9 días']].map(([k,a,b])=>`<div>${im(k)}<h3>${a}</h3><p>${b}</p></div>`).join('');
+  const bs=[...document.querySelectorAll('#nav button')],ps=[...document.querySelectorAll('.pg')];
+  const ir=i=>{ps.forEach((p,j)=>p.classList.toggle('on',i===j));bs.forEach((b,j)=>j===i?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));bs[i].scrollIntoView({block:'nearest',inline:'center'});scrollTo(0,0)};
+  bs.forEach((b,i)=>b.onclick=()=>ir(i)); document.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>ir(+b.dataset.ir));
+  document.getElementById('fo').onsubmit=e=>{e.preventDefault();avisar('Es un ejemplo: aquí te llega el mensaje a ti')};
+}
+</script></body></html>
