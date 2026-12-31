@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fanatika Estudio</title>
-<meta name="claude:search" content="Landing de Fanatika Estudio, estudio de logos y páginas web para emprendimientos. Muestra trabajos reales en círculos, servicios con sus plazos, el proceso en cuatro pasos y un botón para cotizar por WhatsApp. Diseño sobrio en carbón, rosa palo y blanco cálido.">
+<meta name="claude:search" content="Landing de Fanatika Estudio, estudio de logos y páginas web para emprendimientos. Muestra trabajos reales en círculos, servicios con sus plazos, los precios de logo, landing y tienda online en tres hojitas que se eligen y suman un total, el proceso en cuatro pasos y un botón para cotizar por WhatsApp. Diseño sobrio en carbón, rosa palo y blanco cálido.">
 <meta name="description" content="Logos, identidad de marca y páginas web para emprendimientos que quieren verse y vender como profesionales. Cotiza por WhatsApp.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='5' fill='%23C98B9C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +31,7 @@ header .btn:hover{background:var(--tinta);color:var(--claro)}
 @media(max-width:760px){nav{display:none}.firma{font-size:32px}}
 </style>
 <header id="inicio"><a class="firma" href="#inicio" aria-label="Fanatika, inicio">Fanatika</a>
-<nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a></nav>
+<nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#precios">Precios</a><a href="#proceso">Proceso</a></nav>
 <a class="btn" data-wa href="https://wa.me/56940819360" target="_blank" rel="noopener">Contacto</a></header>
 
 <main>
@@ -77,16 +77,87 @@ h1 span{white-space:nowrap}h1 i{display:inline-block;width:.17em;height:.17em;bo
 <style>
 .svc{list-style:none;margin:clamp(44px,6vw,96px) 0 0;padding:0;border-top:1px solid #a89b9f}
 .svc li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 140px;gap:12px 40px;align-items:baseline;padding:clamp(24px,2.6vw,40px) 0;border-bottom:1px solid #a89b9f}
+.svcp{color:var(--gris);font-size:clamp(17px,1.4vw,20px);max-width:46ch;margin-top:26px}
 .svc h3{font-size:clamp(27px,3.3vw,50px);line-height:1.05}.svc p{max-width:50ch}.svc span{font-weight:600;color:var(--ciruela);text-align:right}
 @media(max-width:860px){.svc li{grid-template-columns:minmax(0,1fr)}.svc span{text-align:left}}
 </style>
-<section class="claro" id="servicios"><h2>Cada proyecto, a medida</h2><ul class="svc">
+<section class="claro" id="servicios"><h2>Cada proyecto, a medida</h2><p class="svcp">Todos parten con un abono del 30%. El 70% restante lo pagas cuando ya te gustó, antes de la entrega.</p><ul class="svc">
 <li><h3>Esencial</h3><p>Logo personalizado, paleta de colores, tipografías, íconos para historias y plantilla de post.</p><span>5 a 7 días</span></li>
 <li><h3>Marca Personal</h3><p>Kit de marca completo, set de historias, plantillas de post y tarjeta de presentación.</p><span>7 a 10 días</span></li>
 <li><h3>Marca + Web</h3><p>Tu kit de marca y una landing page lista para recibir clientes, con un botón directo a tu WhatsApp.</p><span>2 a 3 semanas</span></li>
-<li><h3>Web Completa</h3><p>Sitio de varias secciones o tienda para negocios con catálogo. Te enseño a editarlo tú misma.</p><span>3 a 4 semanas</span></li>
+<li><h3>Web Completa</h3><p>Sitio de varias secciones para contar todo lo que haces. Te enseño a editarlo.</p><span>3 a 4 semanas</span></li>
+<li><h3>Tienda online</h3><p>Tu catálogo en Shopify, con carrito, pagos y envíos. Te enseño a manejarla.</p><span>3 a 4 semanas</span></li>
+<li><h3>Contenido para redes</h3><p>Posts, historias y anuncios para Instagram, con el estilo de tu marca.</p><span>Según cantidad</span></li>
 <li><h3>App a medida</h3><p>Una app simple que se instala en el celular, hecha para tu idea: ahorro, pedidos, reservas o lo que necesites.</p><span>4 a 6 semanas</span></li>
 </ul></section>
+
+<style>
+#precios h2{max-width:14ch}#precios .in{color:#5c5257;font-size:clamp(17px,1.4vw,20px);max-width:46ch;margin-top:26px}
+.tabs{display:none}
+.ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.5vw,24px);margin-top:clamp(40px,4.6vw,72px)}
+.op{background:var(--claro);border-radius:28px;padding:clamp(22px,2.2vw,36px);display:flex;flex-direction:column;cursor:pointer;transition:transform .9s cubic-bezier(.2,.8,.2,1),background .35s,color .35s}
+.op h3{font-size:clamp(28px,2.6vw,40px);line-height:1.05}.op>p{color:var(--gris);margin:12px 0 26px;max-width:32ch;min-height:3.1em}
+.op dl{margin:0 0 28px;flex:1;display:flex;flex-direction:column}.op .f{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:18px 0;border-top:1px solid var(--linea);transition:border-color .35s}
+.op dt{font-weight:600;font-size:18px;line-height:1.3}.op dd{margin:0}
+.op .m{font:600 clamp(21px,1.6vw,25px)/1.1 Syne,sans-serif;letter-spacing:-.03em;font-variant-numeric:lining-nums;white-space:nowrap;text-align:right}
+.op .m small{display:block;font:500 14px/1.4 Manrope,sans-serif;letter-spacing:0;color:var(--ciruela);margin-top:4px}
+.op .d{grid-column:1/-1;color:var(--gris);font-size:16px;line-height:1.5}
+.op .t{align-items:end;padding-bottom:0;margin-top:auto}.op .t .m{font-size:clamp(34px,3vw,46px)}.op .t .d{margin-top:6px}
+.tres{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:center;align-items:center;padding:18px 0;border-top:1px solid var(--linea)}
+.tres i{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;line-height:1;font-style:normal;background:var(--palo);color:var(--tinta);animation:elige 6s infinite}
+.tres i:nth-child(1){font:400 24px/1 "Great Vibes",cursive}.tres i:nth-child(2){font:600 17px/1 Syne,sans-serif;letter-spacing:-.03em;animation-delay:2s}.tres i:nth-child(3){font:600 12px/1.3 Manrope,sans-serif;letter-spacing:.06em;animation-delay:4s}
+@keyframes elige{0%,30%{background:var(--rosa);transform:scale(1.07)}38%,92%{background:var(--palo);transform:none}100%{background:var(--rosa);transform:scale(1.07)}}
+.op .pon{appearance:none;font:600 17px Manrope,sans-serif;min-height:54px;border:1.5px solid var(--tinta);border-radius:99px;background:none;color:inherit;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.op .pon:hover{background:var(--tinta);color:var(--claro)}
+.op.si{background:var(--tinta);color:var(--claro);--gris:#B9AEB2;--linea:#574d52}.op.si .m small{color:#E5B3C0}.op.si :focus-visible{outline-color:var(--rosa)}
+.op.si .pon,.op.si .pon:hover{background:var(--rosa);border-color:var(--rosa);color:var(--tinta)}
+.sum{position:sticky;bottom:16px;z-index:4;margin-top:clamp(18px,2vw,28px);background:var(--fondo);border-radius:28px;padding:18px 20px 18px 32px;display:flex;align-items:center;gap:16px clamp(24px,3.4vw,56px);box-shadow:0 14px 40px rgba(42,37,40,.18)}
+.sum div{display:grid;gap:2px}.sum div:first-child{flex:1}.sum small{font-size:14px;color:#5c5257}.sum b{font-weight:600;line-height:1.3}
+.sum .tot b{font:600 clamp(26px,2.6vw,38px)/1.05 Syne,sans-serif;letter-spacing:-.03em;font-variant-numeric:lining-nums;white-space:nowrap}
+ .sum .ab{display:none}
+.sum .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.desp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3vw,56px);margin-top:clamp(44px,5vw,80px);padding-top:28px;border-top:1px solid #a89b9f}
+.desp h3{font-size:clamp(25px,2.1vw,33px);line-height:1.1}.desp b{font-weight:600;font-size:18px}.desp p{color:#5c5257;margin-top:6px;max-width:40ch}
+@media(min-width:1000px){
+ .pre .op:nth-child(1){transform:translateX(102%) rotate(-7deg)}.pre .op:nth-child(2){transform:rotate(1deg);z-index:1}.pre .op:nth-child(3){transform:translateX(-102%) rotate(7deg)}
+}
+@media(min-width:1000px) and (hover:hover){.ops:not(.pre) .op:hover{transform:translateY(-8px) rotate(-.6deg);transition-duration:.35s}}
+@media(max-width:999px){
+ .tabs{display:flex;gap:4px;margin:34px 0 0;padding:4px;border-radius:99px;background:#d8bfc3;position:relative}
+ .tabs button{appearance:none;flex:1 1 auto;min-height:44px;padding:0 10px;border:0;border-radius:99px;background:none;color:var(--tinta);font:600 16px Manrope,sans-serif;cursor:pointer;transition:background .25s,color .25s}
+ .tabs button[aria-current=true]{background:var(--claro)}
+ .ops{display:flex;gap:12px;margin:16px calc(var(--g)*-1) 0;padding:6px var(--g) 10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);scrollbar-width:none}.ops::-webkit-scrollbar{display:none}
+ .op{flex:0 0 min(86%,440px);scroll-snap-align:start;border-radius:24px;padding:24px 22px}.op>p{min-height:0}
+ .pre .op{transform:translateX(70px) rotate(5deg)}.pre .op:nth-child(2){transform:translateX(130px) rotate(8deg)}
+ .sum{border-radius:22px;padding:12px 12px 12px 18px;gap:12px;bottom:12px}.sum .x{display:none}.sum .ab{display:block}.sum div:first-child{flex:none}.sum .tot{flex:1}.sum .nom{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.sum .btn{min-height:50px;padding:0 20px}.sum .tot b{font-size:27px}
+ .desp{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+<section class="palo" id="precios"><h2>Tres opciones, con el precio a la vista</h2><p class="in">Toca lo que necesitas y mira tu total. Pagas por transferencia: 30% para empezar y 70% cuando te guste, antes de la entrega.</p>
+<div class="tabs" role="group" aria-label="Ver opción"><button type="button" aria-current="true">Logo</button><button type="button">Landing</button><button type="button">Tienda online</button></div>
+<div class="pz"><div class="ops" id="ops">
+<article class="op" data-k="logo"><h3>Logo</h3><p>Para que te reconozcan y te recuerden.</p><dl>
+<div class="f"><dt>Creación</dt><dd class="m"><span data-n>$30.000</span><small>una sola vez</small></dd><dd class="d">Te muestro 3 propuestas y eliges tu favorita. Recibes los archivos para redes, web e impresión en 2 a 3 días hábiles.</dd></div>
+<div class="f"><dt>Cada mes</dt><dd class="m">$0<small>sin mensualidad</small></dd></div>
+<div class="f"><dt>Cada año</dt><dd class="m">$0<small>nada que renovar</small></dd></div>
+<div class="tres" aria-hidden="true"><i>Tu marca</i><i>Tu marca</i><i>TU MARCA</i></div>
+<div class="f t"><dt>Total</dt><dd class="m"><span data-n>$30.000</span></dd><dd class="d">Partimos con un abono del 30%: $9.000.</dd></div>
+</dl><button class="pon" type="button" aria-pressed="false">Agregar logo</button></article>
+<article class="op si" data-k="landing"><h3>Landing</h3><p>Para mostrar lo que haces y que te escriban por WhatsApp.</p><dl>
+<div class="f"><dt>Creación</dt><dd class="m"><span data-n>$50.000</span><small>una sola vez</small></dd><dd class="d">Una página con tu marca, adaptada al celular y con botón directo a tu WhatsApp. Lista en 2 a 3 días hábiles desde que me mandas tus textos y fotos, con hasta 3 cambios incluidos.</dd></div>
+<div class="f"><dt>Cada mes</dt><dd class="m">$0<small>sin mensualidad</small></dd><dd class="d">El hosting, que es el espacio donde vive tu página, va en una cuenta gratis a tu nombre. Yo te la configuro.</dd></div>
+<div class="f"><dt>Cada año</dt><dd class="m"><span data-n>$9.990</span><small>dominio .cl</small></dd><dd class="d">Es la dirección de tu página, como tunegocio.cl. Queda a tu nombre y se paga a NIC Chile, sin recargo.</dd></div>
+<div class="f t"><dt>Total para partir</dt><dd class="m"><span data-n>$59.990</span></dd><dd class="d">Partimos con un abono del 30% de la creación: $15.000.</dd></div>
+</dl><button class="pon" type="button" aria-pressed="true">Landing agregada</button></article>
+<article class="op" data-k="tienda"><h3>Tienda online</h3><p>Para vender tus productos con carrito, pagos y envíos.</p><dl>
+<div class="f"><dt>Creación</dt><dd class="m"><span data-n>$250.000</span><small>desde, una sola vez</small></dd><dd class="d">Tu tienda en Shopify, con hasta 15 productos cargados y con pagos y envíos configurados. Te enseño a manejarla.</dd></div>
+<div class="f"><dt>Cada mes</dt><dd class="m">US$25 + IVA<small>plan de Shopify</small></dd><dd class="d">Se lo pagas directo a Shopify y ya trae el hosting. También cobra un 2% de cada venta, aparte de lo que cobre tu medio de pago.</dd></div>
+<div class="f"><dt>Cada año</dt><dd class="m"><span data-n>$9.990</span><small>dominio .cl</small></dd><dd class="d">Queda a tu nombre y se paga a NIC Chile, sin recargo.</dd></div>
+<div class="f t"><dt>Total, desde</dt><dd class="m"><span data-n>$259.990</span></dd><dd class="d">Más tu primer mes de Shopify. Partimos con un abono del 30% de la creación: $75.000.</dd></div>
+</dl><button class="pon" type="button" aria-pressed="false">Agregar tienda</button></article>
+</div>
+<div class="sum" id="sum"><div class="nom" aria-live="polite"><small>Tu proyecto</small><b id="sQ">Landing</b></div><div class="x"><small>Abono para empezar</small><b id="sP">$15.000</b></div><div class="x"><small>Cada mes</small><b id="sM">$0</b></div><div class="x"><small>Cada año</small><b id="sA">$9.990</b></div><div class="tot"><small id="sL">Landing, para partir</small><b id="sT">$59.990</b><small class="ab">Abono para empezar: <span id="sP2">$15.000</span></small></div><a class="btn" id="sB" href="https://wa.me/56940819360" target="_blank" rel="noopener">Lo quiero</a></div></div>
+<div class="desp"><h3>Landing y tienda incluyen</h3><div><b>Una mantención gratis al año</b><p>Revisamos tu página juntos y ajustamos textos, fotos o datos que hayan cambiado.</p></div><div><b>Avisos para que no se te pase</b><p>Te recuerdo cada año renovar tu dominio. Si tienes tienda, también te aviso del pago de Shopify los primeros 3 meses.</p></div></div></section>
 
 <style>
 .dari{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px clamp(40px,7vw,120px);align-items:center;padding-bottom:0}
@@ -105,13 +176,13 @@ h1 span{white-space:nowrap}h1 i{display:inline-block;width:.17em;height:.17em;bo
 </style>
 <section id="proceso"><h2>Cuatro pasos, sin sorpresas</h2><ol>
 <li><h3>Cuéntame tu idea</h3><b>Conversamos por WhatsApp</b><p>Me cuentas de tu negocio y qué necesitas.</p><b>Propuesta clara</b><p>Qué incluye, plazos y valor, antes de empezar.</p></li>
-<li><h3>Diseño tus opciones</h3><b>Propuestas de logo y estilo</b><p>Direcciones visuales pensadas para tu público.</p><b>Reservas con un anticipo</b><p>Aseguras tu cupo del mes.</p></li>
-<li><h3>Eliges tu favorita</h3><b>Ajustamos juntas</b><p>Cambios hasta que quede como la imaginabas.</p><b>Avances en el camino</b><p>Ves cómo va quedando, sin esperar al final.</p></li>
-<li><h3>Todo listo para usar</h3><b>Archivos para redes, web e impresión</b><p>Cada formato que vas a necesitar.</p><b>Te enseño a usarlos</b><p>Para que tu marca se vea igual en todas partes.</p></li>
+<li><h3>Diseño tus opciones</h3><b>Propuestas de logo y estilo</b><p>Direcciones visuales pensadas para tu público.</p><b>Partimos con un abono del 30%</b><p>Con eso reservas tu cupo y empiezo a trabajar.</p></li>
+<li><h3>Eliges tu favorita</h3><b>Hasta 3 cambios incluidos</b><p>Uno puede ser un rediseño completo y los otros, ajustes de colores, textos o estructura. Cada cambio suma días al plazo, y un segundo rediseño se cotiza aparte.</p><b>Avances en el camino</b><p>Ves cómo va quedando, sin esperar al final.</p></li>
+<li><h3>Todo listo para usar</h3><b>Me das el sí y pagas el 70%</b><p>Lo que falta se paga cuando ya te gustó, antes de la entrega.</p><b>Recibes todo tu proyecto</b><p>Cada formato que vas a necesitar, y te enseño a usarlo.</p></li>
 </ol></section>
 
 <style>#cotizar h2{font-size:clamp(40px,7.4vw,120px);line-height:.98;max-width:13ch;margin-bottom:clamp(32px,4vw,56px)}#cotizar small{display:block;font-size:16px;margin-top:20px}</style>
-<section class="palo" id="cotizar"><h2>Cada proyecto es distinto, por eso lo cotizo a medida</h2><a class="btn" data-wa href="https://wa.me/56940819360" target="_blank" rel="noopener">Pedir mi cotización</a><small>Cupos limitados cada mes.</small></section>
+<section class="palo" id="cotizar"><h2>¿Es algo más grande? Lo cotizo a tu medida</h2><a class="btn" data-wa href="https://wa.me/56940819360" target="_blank" rel="noopener">Pedir mi cotización</a><small>Cupos limitados cada mes.</small></section>
 </main>
 
 <style>
@@ -126,10 +197,42 @@ footer .firma{font-size:clamp(72px,12vw,176px);line-height:1.1}footer div{displa
 <script>
 {
   const NUMERO='56940819360', MENSAJE='Hola! Vi tu perfil de Fanatika y quiero cotizar ✨';
-  document.querySelectorAll('[data-wa]').forEach(a=>a.href='https://wa.me/'+NUMERO+'?text='+encodeURIComponent(MENSAJE));
+  document.querySelectorAll('[data-wa]').forEach(a=>a.href='https://wa.me/'+NUMERO+'?text='+encodeURIComponent(a.dataset.wa||MENSAJE));
   // En el celular, el botón fijo aparece al pasar la portada y se esconde donde ya hay otro botón
   const fab=document.getElementById('fab'), vistos=new Set();
   const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vistos.add(e.target):vistos.delete(e.target));fab.classList.toggle('on',!vistos.size)});
-  document.querySelectorAll('.hero,#cotizar,footer').forEach(s=>io.observe(s));
+  document.querySelectorAll('.hero,#precios,#cotizar,footer').forEach(s=>io.observe(s));
 }
-</script></body></html>
+</script>
+<script>
+{
+  // Precios: hojitas que se despliegan y total que se suma al elegir
+  const P={logo:{n:'Logo',t:30000,c:30000,a:0},landing:{n:'Landing',t:59990,c:50000,a:9990},tienda:{n:'Tienda online',t:259990,c:250000,a:9990}};
+  const $=i=>document.getElementById(i), ops=$('ops'), cards=[...ops.querySelectorAll('.op')], tabs=[...document.querySelectorAll('.tabs button')];
+  const plata=n=>'$'+Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,'.'), quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const elegido=new Set(['landing']); let total=59990, ronda=0;
+  const contar=(el,de,a,ms,sigue=()=>true)=>{ if(quieto||de===a){el.textContent=plata(a);return}
+    const t0=performance.now(), paso=t=>{ if(!sigue())return; const k=Math.min(1,(t-t0)/ms); el.textContent=plata(de+(a-de)*(1-(1-k)**3)); if(k<1)requestAnimationFrame(paso)}; requestAnimationFrame(paso)};
+  const pintar=()=>{
+    const el=Object.keys(P).filter(k=>elegido.has(k)), nombre=el.map(k=>P[k].n).join(' + '), nuevo=el.reduce((s,k)=>s+P[k].t,0), tienda=elegido.has('tienda');
+    cards.forEach(c=>{const k=c.dataset.k,si=elegido.has(k),b=c.querySelector('.pon'); c.classList.toggle('si',si); b.setAttribute('aria-pressed',si);
+      b.textContent=k==='logo'?(si?'Logo agregado':'Agregar logo'):k==='landing'?(si?'Landing agregada':'Agregar landing'):(si?'Tienda agregada':'Agregar tienda')});
+    $('sQ').textContent=nombre||'Elige una opción'; $('sM').textContent=tienda?'US$25 + IVA':'$0'; $('sA').textContent=plata(Math.max(0,...el.map(k=>P[k].a)));
+    $('sL').textContent=nombre?(nombre==='Tienda online'?'Tienda':nombre.replace(' online',''))+(tienda?', desde':', para partir'):'Elige una opción';
+    const abono=plata(el.reduce((s,k)=>s+P[k].c,0)*.3); $('sP').textContent=abono; $('sP2').textContent=abono;
+    const r=++ronda; contar($('sT'),total,nuevo,500,()=>r===ronda); total=nuevo;
+    const b=$('sB'); b.setAttribute('aria-disabled',!nombre); b.tabIndex=nombre?0:-1;
+    b.href='https://wa.me/56940819360?text='+encodeURIComponent(`Hola! Vi los precios en tu web y quiero: ${nombre} (${tienda?'desde ':''}${plata(nuevo)} para partir) ✨`);
+  };
+  const tocar=k=>{ if(elegido.has(k))elegido.delete(k); else{ if(k==='landing')elegido.delete('tienda'); if(k==='tienda')elegido.delete('landing'); elegido.add(k)} pintar()};
+  cards.forEach(c=>c.addEventListener('click',()=>{ if(!String(getSelection()))tocar(c.dataset.k)}));
+  const izq=i=>cards[i].offsetLeft-cards[0].offsetLeft;
+  tabs.forEach((b,i)=>b.addEventListener('click',()=>ops.scrollTo({left:izq(i),behavior:quieto?'auto':'smooth'})));
+  ops.addEventListener('scroll',()=>{const fin=ops.scrollLeft+ops.clientWidth>=ops.scrollWidth-4; let a=0; cards.forEach((c,i)=>{if(Math.abs(izq(i)-ops.scrollLeft)<Math.abs(izq(a)-ops.scrollLeft))a=i}); if(fin)a=cards.length-1; tabs.forEach((b,i)=>b.setAttribute('aria-current',i===a))},{passive:true});
+  if(!quieto){ ops.classList.add('pre');
+    const ver=new IntersectionObserver(es=>{ if(!es.some(e=>e.isIntersecting))return; ver.disconnect(); ops.classList.remove('pre');
+      ops.querySelectorAll('[data-n]').forEach(s=>contar(s,0,+s.textContent.replace(/\D/g,''),1100)) },{rootMargin:'0px 0px -25% 0px'}); ver.observe(ops) }
+  pintar();
+}
+</script>
+</body></html>
